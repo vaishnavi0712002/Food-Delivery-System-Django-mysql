@@ -1,0 +1,88 @@
+/* 🌈 Body Background */
+body {
+    background: linear-gradient(to right, #fff5f0, #ffe6e6);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔥 Navbar */
+.navbar {
+    background: linear-gradient(to right, #ff512f, #dd2476) !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.navbar a {
+    color: white !important;
+}
+
+/* 🛍️ Product Card */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* 📸 Image Fix */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* 📝 Card Content */
+.card-body {
+    text-align: center;
+}
+
+/* 🍔 Product Title */
+.card-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* 📄 Description */
+.card-text {
+    color: #555;
+}
+
+/* 🔘 Order Button */
+.btn-primary {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    border: none;
+    border-radius: 20px;
+    padding: 8px 15px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #dd2476, #ff512f);
+}
+
+/* 📦 Order Table */
+table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* 🟥 Delivered Status */
+.text-danger {
+    font-weight: bold;
+}
+
+/* 🟩 Delivered Success */
+.text-success {
+    font-weight: bold;
+}
+
+/* 📱 Responsive spacing */
+.container-fluid {
+    padding: 20px;
+}
